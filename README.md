@@ -12,7 +12,7 @@ My personal portfolio website. I'm a BS Information Technology student looking f
 - Contact details
 
 ## Built with
-HTML and CSS, in a single page hosted on GitHub Pages.
+HTML, JavaScript and CSS, in a single page hosted on GitHub Pages.
 
 ## Contact
 - Email: stevesantos130@gmail.com
