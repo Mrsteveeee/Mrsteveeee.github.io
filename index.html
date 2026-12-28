@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -41,25 +41,29 @@ form{display:grid;gap:.75rem;max-width:32rem}input,textarea{display:block;width:
 button.btn{border:0;font:600 1rem Figtree,system-ui,sans-serif;cursor:pointer;justify-self:start}
 iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:8px}[hidden]{display:none!important}
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="theme.css">
 </head>
 <body>
 <nav><a href="#about">About</a><a href="#services">Services</a><a href="#work">Work samples</a><a href="#availability" id="navAvail" hidden>Availability</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
 <main>
-<section>
-<img class="photo" src="photo.jpg" alt="Steve Santos">
-<h1>Hi, I’m Steve. I help customers and keep your work moving.</h1>
-<p>BS Information Technology student in Muntinlupa City, open to part-time virtual assistant and customer support work.</p>
+<section class="hero">
+<div>
+<h1><small>hi, I’m</small> Steve</h1>
+<p><span class="tag">Virtual assistant and customer support</span></p>
+<p>I help customers and keep your work moving. BS Information Technology student in Muntinlupa City, open to part-time work.</p>
 <a class="btn" href="#contact">Contact me</a><a class="btn alt" href="resume.html">View résumé</a>
-<div class="track"><span>Healthcare insurance support, 1 year 11 months</span><span>Video editing</span><span>IT studies</span></div>
+</div>
+<div class="blob"><img src="Photo.jpg" alt="Steve Santos"></div>
 </section>
 <section id="about">
-<h2>About</h2>
+<h2>Ab<b>out</b></h2>
 <p>I’m a BS Information Technology student with 1 year and 11 months of experience supporting healthcare insurance members at Genpact. I care about clear communication, attention to detail and solving the problem in front of me. I also edit videos, and I’m looking for part-time VA or customer support work.</p>
-<h3>Tools</h3>
-<p>Microsoft Word and PowerPoint (intermediate), Canva, CapCut, Figma, OBS Studio (novice), MySQL and Python (intermediate), Visual Studio Code, C#.</p>
+<h3>Tools I use</h3>
+<ul class="tools"><li>Canva</li><li>CapCut</li><li>Figma</li><li>Word</li><li>PowerPoint</li><li>OBS Studio</li><li>MySQL</li><li>Python</li><li>VS Code</li><li>C#</li></ul>
 </section>
 <section id="services">
-<h2>Services</h2>
+<h2>My <b>services</b></h2>
 <div class="grid">
 <div class="box"><h3>Customer support</h3><p>Answering questions and following up on concerns by phone, email or chat.</p></div>
 <div class="box"><h3>Virtual assistance</h3><p>Email sorting, scheduling, data entry and online research.</p></div>
@@ -67,7 +71,7 @@ iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:8px}[hidden]{display:
 </div>
 </section>
 <section id="work">
-<h2>Work samples</h2>
+<h2>Work <b>samples</b></h2>
 <p>These are practice samples with made-up names and details, not real client data.</p>
 <h3>Support replies</h3>
 <div class="grid">
@@ -87,7 +91,7 @@ iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:8px}[hidden]{display:
 <div class="scroll"><table id="availTable"></table></div>
 </section>
 <section id="experience">
-<h2>Experience</h2>
+<h2>Ex<b>perience</b></h2>
 <h3>Customer Representative, Genpact (Alabang Northgate)</h3>
 <p>May 2024 to March 2026</p>
 <ul><li>Assisted healthcare insurance members with benefits, coverage, eligibility and claims questions.</li><li>Followed quality procedures and company guidelines to give accurate, compliant service.</li><li>Resolved concerns and kept accurate customer records.</li></ul>
@@ -105,7 +109,7 @@ iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:8px}[hidden]{display:
 </div>
 </section>
 <section id="contact">
-<h2>Contact</h2>
+<h2>Con<b>tact</b></h2>
 <p>Tell me what you need help with and the hours you have in mind.</p>
 <form id="form">
 <label>Your name<input name="name" required></label>

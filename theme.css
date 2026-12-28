@@ -1,0 +1,27 @@
+:root{--bg:#f3f1ec;--card:#fff;--ink:#3d4248;--soft:#5d636b;--accent:#3d4248;--on:#fff;--line:#d8d4cb;--y:#ffe135}
+body{overflow-x:hidden;background:var(--bg)}
+nav{justify-content:flex-end}
+h1,h2{font-family:Montserrat,system-ui,sans-serif;font-weight:900;text-transform:uppercase}
+h2{font-size:clamp(2rem,6vw,3.2rem)}h2 b{color:var(--y);font-weight:900;text-shadow:0 2px 0 #3d4248}
+section{border:0;padding:3.5rem 0;box-shadow:0 0 0 100vmax var(--band,var(--bg));clip-path:inset(0 -100vmax);background:var(--band,var(--bg))}
+#about,#projects{--band:#4a5058;--bg:#4a5058;--ink:#fff;--soft:#ddd;--accent:#ffe135;--line:#6a7079;--card:#565c65;color:#fff}
+#services,#experience{--band:#ffe135;--line:#c9ae12}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:1rem;align-items:end;padding:1rem 0 0}
+.hero>div{padding-bottom:3rem;align-self:center}
+.hero h1{font-size:clamp(3rem,11vw,6.5rem);line-height:.95}
+.hero h1 small{display:block;font-size:.42em;text-transform:lowercase}
+.tag{display:inline-block;background:var(--y);padding:.2rem .7rem;font-weight:800;text-transform:uppercase}
+.btn,button.btn{background:#4a5058;color:#fff;border-radius:6px}
+.btn.alt{background:none;color:#3d4248}
+.blob{position:relative;display:flex;justify-content:center;align-items:flex-end;min-height:26rem}
+.blob::before{content:"";position:absolute;inset:-4rem -100vmax 0 8%;background:var(--y);border-radius:45% 0 0 20%/30% 0 0 25%}
+.blob img{position:relative;max-width:100%;max-height:30rem;filter:drop-shadow(4px 0 0 #fff) drop-shadow(-4px 0 0 #fff) drop-shadow(0 -4px 0 #fff)}
+.tools{display:grid;grid-template-columns:repeat(auto-fill,minmax(8.5rem,1fr));gap:.75rem;padding:0;list-style:none}
+.tools li{background:#fff;color:#3d4248;border-radius:14px;padding:1.1rem .5rem;text-align:center;font-weight:700;border-bottom:5px solid var(--y)}
+.box{box-shadow:0 6px 18px #0000001a}
+#contact a{overflow-wrap:anywhere}
+@media(max-width:40rem){.hero{grid-template-columns:1fr}.hero>div{padding-bottom:0}.blob{min-height:20rem}.blob::before{inset:2rem -100vmax 0 -100vmax}nav{justify-content:center}}
+html,body{overflow-x:clip}
+#services h2 b,#experience h2 b{color:#fff}
+#work h2 b,#contact h2 b{color:#3d4248;text-shadow:none;background:linear-gradient(transparent 62%,var(--y) 62%)}
+.grid+h3{margin-top:2rem}
