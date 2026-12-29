@@ -21,3 +21,13 @@ $('form').addEventListener('submit', e => {
   location.href = 'mailto:stevesantos130@gmail.com?subject=' +
     encodeURIComponent('Work inquiry from ' + d.get('name')) + '&body=' + encodeURIComponent(body);
 });
+// Scroll fade
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const watcher = new IntersectionObserver(entries => entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('show'); watcher.unobserve(e.target); }
+  }));
+  document.querySelectorAll('section:not(.hero) > *').forEach(el => {
+    el.classList.add('fade');
+    watcher.observe(el);
+  });
+}

@@ -25,3 +25,6 @@ html,body{overflow-x:clip}
 #services h2 b,#experience h2 b{color:#fff}
 #work h2 b,#contact h2 b{color:#3d4248;text-shadow:none;background:linear-gradient(transparent 62%,var(--y) 62%)}
 .grid+h3{margin-top:2rem}
+/* Scroll fade */
+.fade{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.fade.show{opacity:1;transform:none}
