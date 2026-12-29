@@ -28,3 +28,10 @@ html,body{overflow-x:clip}
 /* Scroll fade */
 .fade{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
 .fade.show{opacity:1;transform:none}
+
+/* Sticky header */
+nav{position:sticky;top:0;z-index:20;max-width:none;justify-content:center;padding:.9rem 1rem;background:#4a5058;box-shadow:0 4px 12px #0003}
+nav a{color:#fff}
+nav a:hover,nav a:focus-visible{color:#ffe135}
+section[id]{scroll-margin-top:4rem}
+@media(max-width:40rem){nav{gap:.25rem 1rem;font-size:.9rem}section[id]{scroll-margin-top:5.5rem}}
