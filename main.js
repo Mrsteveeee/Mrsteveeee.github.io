@@ -22,7 +22,7 @@ $('form').addEventListener('submit', e => {
     encodeURIComponent('Work inquiry from ' + d.get('name')) + '&body=' + encodeURIComponent(body);
 });
 // Scroll fade
-if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+if ('IntersectionObserver' in window) {
   const watcher = new IntersectionObserver(entries => entries.forEach(e => {
     if (e.isIntersecting) { e.target.classList.add('show'); watcher.unobserve(e.target); }
   }));
