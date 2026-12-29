@@ -37,3 +37,9 @@ section[id]{scroll-margin-top:4rem}
 @media(max-width:40rem){nav{gap:.25rem 1rem;font-size:.9rem}section[id]{scroll-margin-top:5.5rem}}
 
 @media(prefers-reduced-motion:reduce){.fade{transform:none;transition:opacity .7s ease}}
+/* Site footer */
+footer{max-width:none;text-align:center;padding:2.5rem 1.25rem;background:#4a5058;color:#fff;border-top:6px solid #ffe135}
+footer strong{font:900 1.5rem Montserrat,system-ui,sans-serif}
+footer p{max-width:none;margin:.5rem 0}
+footer .links{display:flex;flex-wrap:wrap;justify-content:center;gap:1.5rem}
+footer a{color:#ffe135;font-weight:600}
