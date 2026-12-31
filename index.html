@@ -47,8 +47,9 @@ iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:8px}[hidden]{display:
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <style>
 #projects .box{transition:transform .25s ease,box-shadow .25s ease}
-#projects .box:hover,#projects .box:focus-within{transform:translateY(-8px);box-shadow:0 14px 28px rgba(0,0,0,.2)}
-@media(prefers-reduced-motion:reduce){#projects .box{transition:none}#projects .box:hover,#projects .box:focus-within{transform:none}}
+#projects .box:hover,#projects .box:focus-within{transform:translateY(-12px);box-shadow:0 22px 34px rgba(0,0,0,.55),0 0 0 2px #ffe135}
+.clips{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem;max-width:36rem;margin-bottom:1rem}
+.clips video{display:block;width:100%;aspect-ratio:9/16;background:#000;border-radius:6px;margin-bottom:.75rem}
 </style>
 </head>
 <body>
@@ -92,6 +93,12 @@ iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:8px}[hidden]{display:
 <h3 id="vidHead" hidden>Video samples</h3>
 <h3>Video editing</h3>
 <div class="grid" style="max-width:34rem"><div class="box"><a href="video.png" target="_blank"><img class="shot" src="video.png" alt="Editing a gaming episode in CapCut"></a><h3>Gaming playthrough episode</h3><p>Edited in CapCut with a layered episode template.</p></div></div>
+<p>Here are my two samples of my video editing. Both are short vertical videos made for phone viewing, using on-screen text to guide the viewer through the story.</p>
+<div class="clips">
+<div class="box"><video controls playsinline preload="none" poster="edit1.jpg" aria-label="Trading story edit"><source src="edit1.mp4" type="video/mp4"></video><h3>Trading story edit</h3><p>A moody short about trying again after a loss, with timed captions over screen and desk shots.</p></div>
+<div class="box"><video controls playsinline preload="none" poster="edit2.jpg" aria-label="Late-night grind edit"><source src="edit2.mp4" type="video/mp4"></video><h3>Late-night grind edit</h3><p>A motivational short that pairs desk footage with large, word-by-word captions.</p></div>
+</div>
+<script>document.addEventListener('play',e=>document.querySelectorAll('video').forEach(v=>v!==e.target&&v.pause()),true)</script>
 <div class="grid" id="videos"></div>
 <p><a href="https://www.youtube.com/@Mrsteveeee-01/" target="_blank" rel="noopener">Watch my edits on YouTube</a></p>
 </section>
