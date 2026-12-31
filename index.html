@@ -45,6 +45,11 @@ iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:8px}[hidden]{display:
 <link rel="stylesheet" href="theme.css">
 <style>.shot{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top;border-radius:6px;margin-bottom:1rem}</style>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+#projects .box{transition:transform .25s ease,box-shadow .25s ease}
+#projects .box:hover,#projects .box:focus-within{transform:translateY(-8px);box-shadow:0 14px 28px rgba(0,0,0,.2)}
+@media(prefers-reduced-motion:reduce){#projects .box{transition:none}#projects .box:hover,#projects .box:focus-within{transform:none}}
+</style>
 </head>
 <body>
 <nav><a href="#about">About</a><a href="#services">Services</a><a href="#work">Work samples</a><a href="#availability" id="navAvail" hidden>Availability</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
@@ -60,14 +65,14 @@ iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:8px}[hidden]{display:
 </section>
 <section id="about">
 <h2>Ab<b>out</b></h2>
-<p>I’m a BS Information Technology student with 1 year and 11 months of experience supporting healthcare insurance members at Genpact. I care about clear communication, attention to detail and solving the problem in front of me. I also edit videos, and I’m looking for part-time VA or customer support work.</p>
+<p>I’m a BS Information Technology student with 1 year and 11 months of experience supporting healthcare insurance members. I care about clear communication, attention to detail and solving the problem in front of me. I also edit videos, and I’m looking for part-time VA or customer support work.</p>
 <h3>Tools I use</h3>
 <ul class="tools"><li>Canva</li><li>CapCut</li><li>Figma</li><li>Word</li><li>PowerPoint</li><li>OBS Studio</li><li>MySQL</li><li>Python</li><li>VS Code</li><li>C#</li></ul>
 </section>
 <section id="services">
 <h2>My <b>services</b></h2>
 <div class="grid">
-<div class="box"><h3>Customer support</h3><p>Answering questions and following up on concerns by phone, email or chat.</p></div>
+<div class="box"><h3>Customer support</h3><p>Answering questions and following up on concerns by email or chat.</p></div>
 <div class="box"><h3>Virtual assistance</h3><p>Email sorting, scheduling, data entry and online research.</p></div>
 <div class="box"><h3>Video editing</h3><p>Cutting, captions and sound cleanup for short and long videos.</p></div>
 </div>
