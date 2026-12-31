@@ -51,6 +51,16 @@ iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:8px}[hidden]{display:
 .clips{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem;max-width:36rem;margin-bottom:1rem}
 .clips video{display:block;width:100%;aspect-ratio:9/16;background:#000;border-radius:6px;margin-bottom:.75rem}
 </style>
+<style>
+.reel{background:#2f343b;color:#fff;border-radius:16px;padding:2.5rem 1.25rem;margin-top:2rem;text-align:center}
+.reel p{margin-inline:auto;color:#ddd}
+.clips{display:flex;flex-wrap:wrap;justify-content:center;gap:2rem;max-width:none;margin:1.5rem 0 2.5rem}
+.clips figure{margin:0;width:min(100%,24rem)}
+.clips video{display:block;width:100%;aspect-ratio:9/16;background:#000;border-radius:12px;margin-bottom:1rem}
+.behind{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.25rem;align-items:center;text-align:left;background:#ffffff14;border-radius:12px;padding:1.25rem;margin-bottom:2rem}
+.behind .shot{margin:0}.behind p{margin:0}
+.yt{display:inline-block;background:#ffe135;color:#2f343b;font-weight:700;text-decoration:none;padding:.8rem 1.6rem;border-radius:6px}
+</style>
 </head>
 <body>
 <nav><a href="#about">About</a><a href="#services">Services</a><a href="#work">Work samples</a><a href="#availability" id="navAvail" hidden>Availability</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
@@ -91,16 +101,18 @@ iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:8px}[hidden]{display:
 <details><summary>Inbox sorted by priority</summary><div class="scroll"><table><tr><th>Email</th><th>Priority</th><th>Next step</th></tr><tr><td>Client can’t join today’s call</td><td>Urgent</td><td>Reschedule and confirm</td></tr><tr><td>Invoice due Friday</td><td>High</td><td>Flag for approval</td></tr><tr><td>Newsletter</td><td>Low</td><td>Archive</td></tr></table></div></details>
 <details><summary>A day’s calendar</summary><div class="scroll"><table><tr><th>Time</th><th>Item</th></tr><tr><td>9:00</td><td>Check inbox and messages</td></tr><tr><td>10:00</td><td>Client call, agenda sent the day before</td></tr><tr><td>10:45</td><td>Send call notes and action items</td></tr><tr><td>1:00</td><td>Data entry and double-check</td></tr></table></div></details>
 <h3 id="vidHead" hidden>Video samples</h3>
+<div class="reel">
 <h3>Video editing</h3>
-<div class="grid" style="max-width:34rem"><div class="box"><a href="video.png" target="_blank"><img class="shot" src="video.png" alt="Editing a gaming episode in CapCut"></a><h3>Gaming playthrough episode</h3><p>Edited in CapCut with a layered episode template.</p></div></div>
-<p>Here are my two samples of my video editing. Both are short vertical videos made for phone viewing, using on-screen text to guide the viewer through the story.</p>
+<p>Short vertical edits with timed captions.</p>
 <div class="clips">
-<div class="box"><video controls playsinline preload="none" poster="edit1.jpg" aria-label="Trading story edit"><source src="edit1.mp4" type="video/mp4"></video><h3>Trading story edit</h3><p>A moody short about trying again after a loss, with timed captions over screen and desk shots.</p></div>
-<div class="box"><video controls playsinline preload="none" poster="edit2.jpg" aria-label="Late-night grind edit"><source src="edit2.mp4" type="video/mp4"></video><h3>Late-night grind edit</h3><p>A motivational short that pairs desk footage with large, word-by-word captions.</p></div>
+<figure><video controls playsinline preload="none" poster="edit1.jpg"><source src="edit1.mp4" type="video/mp4"></video><figcaption><h3>Trading story edit</h3><p>A moody short about trying again after a loss.</p></figcaption></figure>
+<figure><video controls playsinline preload="none" poster="edit2.jpg"><source src="edit2.mp4" type="video/mp4"></video><figcaption><h3>Late-night grind edit</h3><p>Desk footage with large, word-by-word captions.</p></figcaption></figure>
+</div>
+<div class="behind"><a href="video.png" target="_blank"><img class="shot" src="video.png" alt="Editing a gaming episode in CapCut"></a><div><h3>Behind the edit</h3><p>Gaming playthrough episode, edited in CapCut with a layered episode template.</p></div></div>
+<a class="yt" href="https://www.youtube.com/@Mrsteveeee-01/" target="_blank" rel="noopener">Watch on YouTube</a>
+<div class="grid" id="videos"></div>
 </div>
 <script>document.addEventListener('play',e=>document.querySelectorAll('video').forEach(v=>v!==e.target&&v.pause()),true)</script>
-<div class="grid" id="videos"></div>
-<p><a href="https://www.youtube.com/@Mrsteveeee-01/" target="_blank" rel="noopener">Watch my edits on YouTube</a></p>
 </section>
 <section id="availability" hidden>
 <h2>Availability and setup</h2>
