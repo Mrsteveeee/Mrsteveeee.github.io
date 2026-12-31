@@ -19,7 +19,7 @@ $('form').addEventListener('submit', e => {
   const d = new FormData(e.target);
   const body = d.get('message') + '\n\n' + d.get('name') + '\n' + d.get('email');
   location.href = 'mailto:stevesantos130@gmail.com?subject=' +
-    encodeURIComponent('Work inquiry from ' + d.get('name')) + '&body=' + encodeURIComponent(body);
+    encodeURIComponent(d.get('subject') || 'Work inquiry from ' + d.get('name')) + '&body=' + encodeURIComponent(body);
 });
 // Scroll fade
 if ('IntersectionObserver' in window) {
